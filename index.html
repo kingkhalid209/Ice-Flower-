@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Flower | زهرة الثلج تواصل مباشرة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-primary: #0077b6;
+            --brand-secondary: #00b4d8;
+            --wa-green: #25D366;
+            --glass-bg: rgba(255, 255, 255, 0.9);
+        }
+
+        * { box-sizing: border-box; transition: 0.3s ease; }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .landing-wrapper {
+            width: 100%;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        /* رأس الصفحة الإعلاني */
+        .brand-hero {
+            text-align: center;
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            color: white;
+            padding: 40px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0, 119, 182, 0.2);
+            margin-bottom: -40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .brand-hero h1 { margin: 0; font-size: 32px; font-weight: 900; }
+        .brand-hero p { margin: 5px 0 0; font-size: 15px; opacity: 0.9; }
+
+        /* البطاقة الرئيسية */
+        .main-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            padding: 60px 25px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+            border: 1px solid white;
+        }
+
+        /* قسم المميزات */
+        .ad-banner {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .feature-box {
+            background: #fff;
+            padding: 10px;
+            border-radius: 15px;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--brand-primary);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+
+        /* النموذج */
+        .form-section h3 {
+            text-align: center;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .input-group { margin-bottom: 18px; text-align: right; }
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--brand-primary);
+        }
+
+        .input-group input, .input-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1.5px solid #edf2f7;
+            border-radius: 12px;
+            background: #f8fafc;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        .input-group input:focus {
+            border-color: var(--brand-secondary);
+            background: #fff;
+            outline: none;
+        }
+
+        /* زر التواصل الإعلاني */
+        .btn-cta {
+            width: 100%;
+            background: var(--wa-green);
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: 900;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4);
+        }
+
+        /* روابط الثقة */
+        .trust-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .trust-btn {
+            text-align: center;
+            padding: 12px;
+            border: 1.5px solid var(--brand-primary);
+            border-radius: 12px;
+            color: var(--brand-primary);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .trust-btn:hover {
+            background: var(--brand-primary);
+            color: white;
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 11px;
+            color: #94a3b8;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="landing-wrapper">
+    <header class="brand-hero">
+        <h1>زهرة الثلج | ICE FLOWER</h1>
+        <p>فخامة الاختيار.. سرعة التنفيذ ✨</p>
+    </header>
+
+    <main class="main-card">
+        <div class="ad-banner">
+            <div class="feature-box">⭐ 4.9 تقييم</div>
+            <div class="feature-box">🚚 شحن سريع</div>
+            <div class="feature-box">🔒 جودة مضمونة</div>
+        </div>
+
+        <div class="form-section">
+            <h3>طلب تواصل سريع</h3>
+            
+            <div class="input-group">
+                <label>الاسم الكريم</label>
+                <input type="text" id="custName" placeholder="أدخل اسمك هنا">
+            </div>
+
+            <div class="input-group">
+                <label>رقم الجوال</label>
+                <input type="tel" id="custPhone" placeholder="05xxxxxxxx">
+            </div>
+
+            <div class="input-group">
+                <label>بماذا يمكننا خدمتك؟</label>
+                <textarea id="custMsg" rows="2" placeholder="اكتب طلبك أو استفسارك..."></textarea>
+            </div>
+
+            <button class="btn-cta" onclick="executeWhatsApp()">
+                بدء المحادثة عبر واتساب
+            </button>
+        </div>
+
+        <div class="trust-links">
+            <a href="https://salla.sa/ICEFLOWER/reviews" class="trust-btn">تقييماتنا الرسمية</a>
+            <a href="https://salla.sa/ICEFLOWER/testimonials" class="trust-btn">تجارب العملاء</a>
+        </div>
+
+        <p class="footer-note">جميع الحقوق محفوظة لمتجر زهرة الثلج ©  2026 </p> 
+      <p class="footer-note"> تم التطوير StarsWorld0.com</p>
+    </main>
+</div>
+
+<script>
+    function executeWhatsApp() {
+        const storePhone = "966508026513";
+        const name = document.getElementById('custName').value;
+        const phone = document.getElementById('custPhone').value;
+        const msg = document.getElementById('custMsg').value;
+
+        if(!name || !phone) {
+            alert("لطفاً، نرجو كتابة الاسم ورقم الجوال لخدمتكم بشكل أفضل.");
+            return;
+        }
+
+        const template = `*طلب تواصل من صفحة زهرة الثلج الإعلانية*%0A` +
+                         `----------------------------%0A` +
+                         `👤 *الاسم:* ${name}%0A` +
+                         `📱 *الجوال:* ${phone}%0A` +
+                         `📝 *الاستفسار:* ${msg}%0A` +
+                         `----------------------------%0A` +
+                         `*يسعدنا الرد على استفساركم فوراً*`;
+
+        window.open(`https://wa.me/${storePhone}?text=${template}`, '_blank');
+    }
+</script>
+
+</body>
+</html>
